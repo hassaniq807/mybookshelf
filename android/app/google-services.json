@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "334558407843",
+    "project_id": "booktracker-fbf29",
+    "storage_bucket": "booktracker-fbf29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:334558407843:android:984f60e41ee36df0ae6316",
+        "android_client_info": {
+          "package_name": "iq.edu.nahrain.book_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY4ZFRwZ6082vG6FM5NV2p3oK5bYeEyuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

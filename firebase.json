@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "booktracker-fbf29",
+          "appId": "1:334558407843:android:984f60e41ee36df0ae6316",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "booktracker-fbf29",
+          "configurations": {
+            "android": "1:334558407843:android:984f60e41ee36df0ae6316",
+            "web": "1:334558407843:web:9d37c579ddb47a76ae6316"
+          }
+        }
+      }
+    }
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
