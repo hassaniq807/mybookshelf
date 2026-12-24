@@ -68,3 +68,4 @@ Defined in `lib/models/book_item.dart`:
 - **Use Android or Chrome (Not Windows Desktop)**: `lib/firebase_options.dart` is generated for `android` and `web` only. Running on Windows desktop will throw an `UnsupportedError`.
 - **First-Time Run**: Always run `flutter pub get` after cloning the repository to fetch all required Flutter and Firebase dependencies.
 - **Clean Rebuild**: If switching machines or Flutter/Gradle SDK versions, run `flutter clean` followed by `flutter pub get` before running the app.
+
